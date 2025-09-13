@@ -1,0 +1,307 @@
+{
+  "page1": {
+    "title": "#1 Church Software Platform",
+    "subtitle": "​​Simply Manage Church Giving, Administration, and Engagement in a Single Place",
+    "description": "We provide technology that finally works for churches, not against them. Our easy-to-use platform includes everything you need to run your church – plus world-class support at every stage – so you can cut back on busywork and Simply Serve™.",
+    "cta1": {
+      "text": "SignUp Now",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "Learn More",
+      "to": "/blogs"
+    }
+  },
+  "page2": {
+    "title": "1 Million gifts processed each year by OVER 50,000 churches in 55 countries",
+    "partners": [
+      {
+        "name": "Company A",
+        "logo": ""
+      },
+      {
+        "name": "Company B",
+        "logo": ""
+      },
+      {
+        "name": "Company C",
+        "logo": ""
+      },
+      {
+        "name": "Company D",
+        "logo": ""
+      },
+      {
+        "name": "Company E",
+        "logo": ""
+      },
+      {
+        "name": "Company F",
+        "logo": ""
+      },
+      {
+        "name": "Company G",
+        "logo": ""
+      }
+    ]
+  },
+  "page3": {
+    "title": "Why Choose Our Platform",
+    "features": [
+      {
+        "icon": "",
+        "title": "ALL ACCESS",
+        "description": "Seamlessly connect with your existing tools and workflows."
+      },
+      {
+        "icon": "",
+        "title": "GIVING",
+        "description": "Get actionable insights with our powerful reporting tools."
+      },
+      {
+        "icon": "",
+        "title": "CHURCH MANAGEMENT",
+        "description": "Our expert team is always ready to help you succeed."
+      },
+      {
+        "icon": "",
+        "title": "CHURCH APPS",
+        "description": "Enterprise-grade security to protect your valuable data."
+      }
+    ]
+  },
+  "page4": {
+    "title": "Everything you need to run your church—for one low monthly price.",
+    "subtitle": "Our All Access plan gives you access to the entire product suite for the low cost of $119/month. With All Access you get:",
+    "description": "Our comprehensive solution provides all the tools your team needs to collaborate effectively and achieve better results.",
+    "points": [
+      {
+        "text": "Complete Giving Solution"
+      },
+      {
+        "text": "Automated workflows to save time"
+      },
+      {
+        "text": "Advanced permission controls"
+      },
+      {
+        "text": "Mobile apps for on-the-go access"
+      }
+    ],
+    "cta": {
+      "text": "Know more about us",
+      "to": "/about"
+    }
+  },
+  "page5": {
+    "title": "Simple, Transparent Pricing",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$19/month",
+        "features": [
+          {
+            "text": "Up to 10 users",
+            "available": true
+          },
+          {
+            "text": "Basic analytics",
+            "available": true
+          },
+          {
+            "text": "Email support",
+            "available": true
+          },
+          {
+            "text": "API access",
+            "available": false
+          },
+          {
+            "text": "Advanced reporting",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "Start Free Trial",
+          "to": "/pricing/basic-plan"
+        }
+      },
+      {
+        "name": "Professional",
+        "price": "$49/month",
+        "features": [
+          {
+            "text": "Up to 50 users",
+            "available": true
+          },
+          {
+            "text": "Advanced analytics",
+            "available": true
+          },
+          {
+            "text": "Priority support",
+            "available": true
+          },
+          {
+            "text": "API access",
+            "available": true
+          },
+          {
+            "text": "Advanced reporting",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "Start Free Trial",
+              "to": "/pricing/pro-plan"
+    }
+      },
+      {
+        "name": "Enterprise",
+        "price": "$99/month",
+        "features": [
+          {
+            "text": "Unlimited users",
+            "available": true
+          },
+          {
+            "text": "Premium analytics",
+            "available": true
+          },
+          {
+            "text": "24/7 support",
+            "available": true
+          },
+          {
+            "text": "API access",
+            "available": true
+          },
+          {
+            "text": "Advanced reporting",
+            "available": true
+          }
+        ],
+        "cta": {
+          "text": "Contact Sales",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "Custom Enterprise Options",
+    "subtitle": "Custom package solutions for large churches of 2,000+",
+    "description": "✓ Negotiated Processing Rates     ✓ Premium Onboarding ✓ Dedicated Customer Success Manager",
+    "images": [
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6751f145671d3e6d811318c7_saddleback.png",
+        "alt": "Church service"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6896b524b7c50904d1a384c4_rivervalley-p-1080.png",
+        "alt": "Community event"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fd1c83d64ec34eab0_rock.webp",
+        "alt": "Volunteers working"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fa2a1dbe739ef7561_planet.webp",
+        "alt": "Volunteers working"
+      }
+    ]
+  },
+  "page7": {
+    "title": "Ministry is already hard. Your church software shouldn’t make it harder.",
+    "subtitle": "Too many churches are overwhelmed with administrative work and confusing software that makes it harder to serve their members – and their mission. That’s why we created our platform.",
+    "features": [
+      {
+        "icon": "",
+        "title": "No extra steps",
+        "description": "Just simple, intuitive tools that work well together and make it easier to get everything done."
+      },
+      {
+        "icon": "",
+        "title": "No hidden costs",
+        "description": "Just predictable pricing, transparent fees, and the time and money savings that only come from best-in-breed products.‍ Plus, Giving has no monthly fees!"
+      },
+      {
+        "icon": "",
+        "title": "No unanswered questions",
+        "description": "Just standout technical support and customer service from day one."
+      }
+    ]
+  },
+  "page8": {
+    "title": "Customer Reviews",
+    "reviews": [
+      {
+        "rating": 5,
+        "name": "Alex Turner",
+        "date": "March 15, 2023",
+        "comment": "The best business solution we've implemented. Worth every penny."
+      },
+      {
+        "rating": 4,
+        "name": "Jessica Williams",
+        "date": "February 28, 2023",
+        "comment": "Great platform with excellent features. The mobile app could use some improvements."
+      },
+      {
+        "rating": 5,
+        "name": "David Kim",
+        "date": "April 2, 2023",
+        "comment": "Implementation was seamless and the results were immediate. Highly recommended!"
+      }
+    ]
+  },
+  "page9": {
+    "title": "Church Fundraising Blog",
+    "blogs": [
+      {
+        "title": "7 Creative Church Fundraising Ideas That Inspire Generosity",
+        "date": "July 15, 2023",
+        "excerpt": "From digital giving campaigns to community-focused events, explore practical and faith-driven ideas that help churches raise funds while strengthening relationships with members.",
+        "image": "/images/blog/fundraising-ideas.jpg",
+        "readTime": "7 min read",
+        "url": "/blogs"
+      },
+      {
+        "title": "How to Engage Donors and Build Lasting Support for Your Ministry",
+        "date": "June 28, 2023",
+        "excerpt": "Learn strategies to connect with donors on a deeper level, nurture long-term relationships, and create a culture of generosity in your congregation.",
+        "image": "/images/blog/donor-engagement.jpg",
+        "readTime": "9 min read",
+        "url": "/blogs"
+      },
+      {
+        "title": "The Role of Digital Giving in Modern Church Fundraising",
+        "date": "June 10, 2023",
+        "excerpt": "Discover how online giving platforms, text-to-give, and mobile apps are transforming the way churches collect tithes and offerings.",
+        "image": "/images/blog/digital-giving.jpg",
+        "readTime": "6 min read",
+        "url": "/blogs"
+      },
+      {
+        "title": "Planning a Successful Fundraising Event for Your Church",
+        "date": "May 25, 2023",
+        "excerpt": "Step-by-step guide to hosting impactful events—from charity dinners to mission trip fundraisers—that bring people together and raise vital support.",
+        "image": "/images/blog/fundraising-event.jpg",
+        "readTime": "10 min read",
+              "url": "/blogs"
+},
+      {
+        "title": "Church Budgeting 101: Aligning Finances with Mission",
+        "date": "May 5, 2023",
+        "excerpt": "Practical tips for creating a church budget that supports ministry growth, effective fundraising, and financial transparency.",
+        "image": "/images/blog/church-budgeting.jpg",
+        "readTime": "8 min read",
+        "url": "/blogs"
+      }
+    ]
+  },
+  "page10": {
+    "title": "Join over 50,000 churches who trust our platform to help run their church",
+    "subtitle": "See how so many churches are growing generosity and deepening community with us."
+  }
+}

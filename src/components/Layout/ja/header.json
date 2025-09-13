@@ -1,0 +1,16 @@
+{
+  "logoAlt": "{websiteName} ロゴ",
+  "nav": {
+    "joinChurches": "教会に参加",
+    "donate": "寄付",
+    "pledges": "誓約",
+    "manageEvents": "イベント管理",
+    "login": "ログイン",
+    "signup": "登録",
+    "logout": "ログアウト"
+  },
+  "languageSelector": {
+    "heading": "言語",
+    "changeLanguageLabel": "言語を変更"
+  }
+}

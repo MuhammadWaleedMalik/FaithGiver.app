@@ -1,0 +1,307 @@
+{
+  "page1": {
+    "title": "#1 教会向けソフトウェアプラットフォーム",
+    "subtitle": "献金・運営・会衆エンゲージメントを1つのプラットフォームで簡単管理",
+    "description": "私たちは教会を助けるための技術を提供します。複雑さを増すツールではなく、奉仕を支える道具です。私たちの使いやすいプラットフォームには、教会運営に必要なすべてが含まれており、各ステージで世界基準のサポートを提供します。事務作業を減らし、Simply Serve™ に集中できます。",
+    "cta1": {
+      "text": "今すぐ登録",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "詳しく知る",
+      "to": "/blogs"
+    }
+  },
+  "page2": {
+    "title": "年間100万件以上の献金処理、55か国・50,000以上の教会にサービスを提供",
+    "partners": [
+      {
+        "name": "会社 A",
+        "logo": ""
+      },
+      {
+        "name": "会社 B",
+        "logo": ""
+      },
+      {
+        "name": "会社 C",
+        "logo": ""
+      },
+      {
+        "name": "会社 D",
+        "logo": ""
+      },
+      {
+        "name": "会社 E",
+        "logo": ""
+      },
+      {
+        "name": "会社 F",
+        "logo": ""
+      },
+      {
+        "name": "会社 G",
+        "logo": ""
+      }
+    ]
+  },
+  "page3": {
+    "title": "私たちのプラットフォームを選ぶ理由",
+    "features": [
+      {
+        "icon": "",
+        "title": "オールアクセス",
+        "description": "既存のツールやワークフローとシームレスに連携。"
+      },
+      {
+        "icon": "",
+        "title": "献金管理",
+        "description": "強力なレポートツールで行動可能なインサイトを取得。"
+      },
+      {
+        "icon": "",
+        "title": "教会運営",
+        "description": "専門チームがいつでもあなたの成功をサポートします。"
+      },
+      {
+        "icon": "",
+        "title": "教会アプリ",
+        "description": "エンタープライズ級のセキュリティで大切なデータを保護。"
+      }
+    ]
+  },
+  "page4": {
+    "title": "低料金の月額で、教会運営に必要なすべてを。",
+    "subtitle": "オールアクセスパッケージは月額119ドルで、製品スイートをすべて利用可能。含まれる内容：",
+    "description": "包括的なソリューションにより、チームは必要なすべてのツールを使って効率的に協力し、より良い成果を上げられます。",
+    "points": [
+      {
+        "text": "完全な献金ソリューション"
+      },
+      {
+        "text": "時間を節約する自動化プロセス"
+      },
+      {
+        "text": "高度な権限管理"
+      },
+      {
+        "text": "どこでも使えるモバイルアプリ"
+      }
+    ],
+    "cta": {
+      "text": "私たちについてもっと知る",
+      "to": "/about"
+    }
+  },
+  "page5": {
+    "title": "シンプルで透明な料金",
+    "plans": [
+      {
+        "name": "ベーシック",
+        "price": "月額 $19",
+        "features": [
+          {
+            "text": "最大10ユーザー",
+            "available": true
+          },
+          {
+            "text": "基本分析",
+            "available": true
+          },
+          {
+            "text": "メールサポート",
+            "available": true
+          },
+          {
+            "text": "APIアクセス",
+            "available": false
+          },
+          {
+            "text": "高度なレポート",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "無料トライアルを開始",
+               "to": "/pricing/basic-plan"
+   }
+      },
+      {
+        "name": "プロ",
+        "price": "月額 $49",
+        "features": [
+          {
+            "text": "最大50ユーザー",
+            "available": true
+          },
+          {
+            "text": "高度な分析",
+            "available": true
+          },
+          {
+            "text": "優先サポート",
+            "available": true
+          },
+          {
+            "text": "APIアクセス",
+            "available": true
+          },
+          {
+            "text": "高度なレポート",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "無料トライアルを開始",
+          "to": "/pricing/pro-plan"
+        }
+      },
+      {
+        "name": "エンタープライズ",
+        "price": "月額 $99",
+        "features": [
+          {
+            "text": "無制限ユーザー",
+            "available": true
+          },
+          {
+            "text": "トップレベル分析",
+            "available": true
+          },
+          {
+            "text": "24時間365日サポート",
+            "available": true
+          },
+          {
+            "text": "APIアクセス",
+            "available": true
+          },
+          {
+            "text": "高度なレポート",
+            "available": true
+          }
+        ],
+        "cta": {
+          "text": "営業に問い合わせる",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "大規模教会向けカスタムオプション",
+    "subtitle": "会衆2,000人以上の教会に特化したプラン",
+    "description": "✓ 特別料金   ✓ 高度な導入サポート   ✓ 専属カスタマーサクセスマネージャー",
+    "images": [
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6751f145671d3e6d811318c7_saddleback.png",
+        "alt": "礼拝の様子"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6896b524b7c50904d1a384c4_rivervalley-p-1080.png",
+        "alt": "地域イベント"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fd1c83d64ec34eab0_rock.webp",
+        "alt": "ボランティア活動"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fa2a1dbe739ef7561_planet.webp",
+        "alt": "奉仕の様子"
+      }
+    ]
+  },
+  "page7": {
+    "title": "牧会は簡単ではありません。だから教会ソフトはもっとシンプルであるべきです。",
+    "subtitle": "多くの教会は管理業務や複雑なソフトに圧倒され、会衆を牧会し使命を果たすことが難しくなっています。だからこそ私たちはこのプラットフォームを作りました。",
+    "features": [
+      {
+        "icon": "",
+        "title": "余計な手間なし",
+        "description": "シンプルで直感的なツールが連携し、すべてのタスクを簡単に。"
+      },
+      {
+        "icon": "",
+        "title": "隠れた費用なし",
+        "description": "透明な料金設定。効率的なプロダクトにより時間とコストを節約。献金機能は月額無料！"
+      },
+      {
+        "icon": "",
+        "title": "疑問はすぐ解決",
+        "description": "初日から卓越した技術サポートとカスタマーサービスを提供。"
+      }
+    ]
+  },
+  "page8": {
+    "title": "お客様の声",
+    "reviews": [
+      {
+        "rating": 5,
+        "name": "アレックス・ターナー",
+        "date": "2023年3月15日",
+        "comment": "導入した中で最高のソリューション。投資以上の価値があります。"
+      },
+      {
+        "rating": 4,
+        "name": "ジェシカ・ウィリアムズ",
+        "date": "2023年2月28日",
+        "comment": "機能がとても優れています。モバイルアプリはまだ改善の余地あり。"
+      },
+      {
+        "rating": 5,
+        "name": "デイビッド・キム",
+        "date": "2023年4月2日",
+        "comment": "導入プロセスが非常にスムーズで、即効性がありました。強くおすすめします！"
+      }
+    ]
+  },
+  "page9": {
+    "title": "教会資金調達ブログ",
+    "blogs": [
+      {
+        "title": "寛大さを引き出す7つの革新的な教会資金調達アイデア",
+        "date": "2023年7月15日",
+        "excerpt": "デジタル献金キャンペーンから地域イベントまで、教会が資金を集め、関係を深める実践的で信仰に基づいた方法を紹介します。",
+        "image": "/images/blog/fundraising-ideas.jpg",
+        "readTime": "7分で読めます",
+        "url": "/blog/church-fundraising-ideas"
+      },
+      {
+        "title": "寄付者との長期的関係を築き、ミニストリーを支える方法",
+        "date": "2023年6月28日",
+        "excerpt": "寄付者とより深くつながり、長期的な関係を育み、会衆の中で寛大さの文化を築く方法を学びましょう。",
+        "image": "/images/blog/donor-engagement.jpg",
+        "readTime": "9分で読めます",
+        "url": "/blog/donor-engagement"
+      },
+      {
+        "title": "現代教会の資金調達におけるデジタル献金の役割",
+        "date": "2023年6月10日",
+        "excerpt": "オンライン献金プラットフォーム、SMS献金、モバイルアプリが教会の十一献金や寄付の方法をどのように変革しているかを理解しましょう。",
+        "image": "/images/blog/digital-giving.jpg",
+        "readTime": "6分で読めます",
+        "url": "/blog/digital-giving"
+      },
+      {
+        "title": "成功する教会資金調達イベントの企画方法",
+        "date": "2023年5月25日",
+        "excerpt": "チャリティーディナーから宣教資金集めまで、心を一つにしながら資金を集める影響力のあるイベントのステップバイステップガイド。",
+        "image": "/images/blog/fundraising-event.jpg",
+        "readTime": "10分で読めます",
+        "url": "/blog/church-fundraising-event"
+      },
+      {
+        "title": "教会予算の基本：財務と使命を一致させる",
+        "date": "2023年5月5日",
+        "excerpt": "教会予算を立てるための実践的アドバイス。ミニストリーの成長を支え、効果的に資金を調達し、財務の透明性を確保します。",
+        "image": "/images/blog/church-budgeting.jpg",
+        "readTime": "8分で読めます",
+        "url": "/blog/church-budgeting"
+      }
+    ]
+  },
+  "page10": {
+    "title": "50,000以上の教会が私たちのプラットフォームを信頼",
+    "subtitle": "多くの教会が私たちのプラットフォームを通じて寛大さを育み、コミュニティを深めています。"
+  }
+}

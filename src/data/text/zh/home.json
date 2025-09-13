@@ -1,0 +1,307 @@
+{
+  "page1": {
+    "title": "#1 教会软件平台",
+    "subtitle": "​​在一个平台上轻松管理教会奉献、行政和会众参与",
+    "description": "我们提供真正为教会服务的技术，而不是与之对立的工具。我们的易用平台包含运行教会所需的一切——并在每个阶段提供世界级支持——让您减少繁琐事务，专注于 Simply Serve™。",
+    "cta1": {
+      "text": "立即注册",
+      "to": "/signup"
+    },
+    "cta2": {
+      "text": "了解更多",
+      "to": "/blogs"
+    }
+  },
+  "page2": {
+    "title": "每年处理超过 100 万笔奉献，服务 55 个国家的 50,000 多间教会",
+    "partners": [
+      {
+        "name": "公司 A",
+        "logo": ""
+      },
+      {
+        "name": "公司 B",
+        "logo": ""
+      },
+      {
+        "name": "公司 C",
+        "logo": ""
+      },
+      {
+        "name": "公司 D",
+        "logo": ""
+      },
+      {
+        "name": "公司 E",
+        "logo": ""
+      },
+      {
+        "name": "公司 F",
+        "logo": ""
+      },
+      {
+        "name": "公司 G",
+        "logo": ""
+      }
+    ]
+  },
+  "page3": {
+    "title": "为什么选择我们的平台",
+    "features": [
+      {
+        "icon": "",
+        "title": "全方位访问",
+        "description": "与您现有的工具和工作流程无缝连接。"
+      },
+      {
+        "icon": "",
+        "title": "奉献管理",
+        "description": "通过强大的报告工具获取可操作的洞察。"
+      },
+      {
+        "icon": "",
+        "title": "教会管理",
+        "description": "我们的专业团队随时准备帮助您成功。"
+      },
+      {
+        "icon": "",
+        "title": "教会应用",
+        "description": "企业级安全措施保护您的宝贵数据。"
+      }
+    ]
+  },
+  "page4": {
+    "title": "只需一个低月费，即可拥有运行教会所需的一切。",
+    "subtitle": "我们的全方位套餐（All Access）仅需 $119/月，即可解锁完整产品套件。您将获得：",
+    "description": "我们的综合解决方案为您的团队提供所有必要工具，助力高效协作，取得更好成果。",
+    "points": [
+      {
+        "text": "完整的奉献解决方案"
+      },
+      {
+        "text": "节省时间的自动化流程"
+      },
+      {
+        "text": "高级权限控制"
+      },
+      {
+        "text": "随时随地使用的移动应用"
+      }
+    ],
+    "cta": {
+      "text": "了解更多关于我们",
+      "to": "/about"
+    }
+  },
+  "page5": {
+    "title": "简单透明的价格",
+    "plans": [
+      {
+        "name": "基础版",
+        "price": "$19/月",
+        "features": [
+          {
+            "text": "最多 10 位用户",
+            "available": true
+          },
+          {
+            "text": "基础分析",
+            "available": true
+          },
+          {
+            "text": "电子邮件支持",
+            "available": true
+          },
+          {
+            "text": "API 访问",
+            "available": false
+          },
+          {
+            "text": "高级报告",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "开始免费试用",
+                   "to": "/pricing/basic-plan"
+   }
+      },
+      {
+        "name": "专业版",
+        "price": "$49/月",
+        "features": [
+          {
+            "text": "最多 50 位用户",
+            "available": true
+          },
+          {
+            "text": "高级分析",
+            "available": true
+          },
+          {
+            "text": "优先支持",
+            "available": true
+          },
+          {
+            "text": "API 访问",
+            "available": true
+          },
+          {
+            "text": "高级报告",
+            "available": false
+          }
+        ],
+        "cta": {
+          "text": "开始免费试用",
+              "to": "/pricing/pro-plan"
+    }
+      },
+      {
+        "name": "企业版",
+        "price": "$99/月",
+        "features": [
+          {
+            "text": "无限用户",
+            "available": true
+          },
+          {
+            "text": "顶级分析",
+            "available": true
+          },
+          {
+            "text": "7×24 小时支持",
+            "available": true
+          },
+          {
+            "text": "API 访问",
+            "available": true
+          },
+          {
+            "text": "高级报告",
+            "available": true
+          }
+        ],
+        "cta": {
+          "text": "联系销售",
+          "to": "/contact"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "企业定制选项",
+    "subtitle": "为 2000+ 会众的大型教会量身定制套餐方案",
+    "description": "✓ 协议费率   ✓ 高级入驻服务   ✓ 专属客户成功经理",
+    "images": [
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6751f145671d3e6d811318c7_saddleback.png",
+        "alt": "教会礼拜"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/6896b524b7c50904d1a384c4_rivervalley-p-1080.png",
+        "alt": "社区活动"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fd1c83d64ec34eab0_rock.webp",
+        "alt": "志愿者服务"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/5f6a31379c9e2712518b8d6c/66ff9b8fa2a1dbe739ef7561_planet.webp",
+        "alt": "志愿者服务"
+      }
+    ]
+  },
+  "page7": {
+    "title": "牧养已经不易，您的教会软件不该让事情更复杂。",
+    "subtitle": "许多教会被行政工作和复杂的软件淹没，这让他们更难服事会众和完成使命。这就是我们创建平台的原因。",
+    "features": [
+      {
+        "icon": "",
+        "title": "无额外步骤",
+        "description": "简单直观的工具，彼此良好协作，轻松完成所有任务。"
+      },
+      {
+        "icon": "",
+        "title": "无隐藏费用",
+        "description": "透明的价格和费用，只有高效的产品才能带来时间和金钱的节省。奉献功能无月费！"
+      },
+      {
+        "icon": "",
+        "title": "无疑问得不到解答",
+        "description": "从第一天起就提供卓越的技术支持和客户服务。"
+      }
+    ]
+  },
+  "page8": {
+    "title": "客户评价",
+    "reviews": [
+      {
+        "rating": 5,
+        "name": "Alex Turner",
+        "date": "2023年3月15日",
+        "comment": "我们实施过的最佳商业解决方案，物超所值。"
+      },
+      {
+        "rating": 4,
+        "name": "Jessica Williams",
+        "date": "2023年2月28日",
+        "comment": "功能非常出色的平台。移动应用还有提升空间。"
+      },
+      {
+        "rating": 5,
+        "name": "David Kim",
+        "date": "2023年4月2日",
+        "comment": "上线过程非常顺利，效果立竿见影。强烈推荐！"
+      }
+    ]
+  },
+  "page9": {
+    "title": "教会筹款博客",
+    "blogs": [
+      {
+        "title": "7 个激发慷慨的创新教会筹款点子",
+        "date": "2023年7月15日",
+        "excerpt": "从数字奉献活动到社区活动，探索能帮助教会筹集资金并增进关系的实用信仰驱动方案。",
+        "image": "/images/blog/fundraising-ideas.jpg",
+        "readTime": "7 分钟阅读",
+        "url": "/blog/church-fundraising-ideas"
+      },
+      {
+        "title": "如何与捐助者建立长期关系，支持您的事工",
+        "date": "2023年6月28日",
+        "excerpt": "学习如何与捐助者建立更深层次的联系，培养长期关系，并在会众中营造慷慨文化。",
+        "image": "/images/blog/donor-engagement.jpg",
+        "readTime": "9 分钟阅读",
+        "url": "/blog/donor-engagement"
+      },
+      {
+        "title": "数字奉献在现代教会筹款中的角色",
+        "date": "2023年6月10日",
+        "excerpt": "了解在线奉献平台、短信奉献和移动应用如何改变教会收取十一奉献和捐赠的方式。",
+        "image": "/images/blog/digital-giving.jpg",
+        "readTime": "6 分钟阅读",
+        "url": "/blog/digital-giving"
+      },
+      {
+        "title": "如何策划一场成功的教会筹款活动",
+        "date": "2023年5月25日",
+        "excerpt": "逐步指南，帮助您举办有影响力的活动——从慈善晚宴到宣教筹款——既能凝聚人心，又能筹集资金。",
+        "image": "/images/blog/fundraising-event.jpg",
+        "readTime": "10 分钟阅读",
+        "url": "/blog/church-fundraising-event"
+      },
+      {
+        "title": "教会预算入门：让财务与使命一致",
+        "date": "2023年5月5日",
+        "excerpt": "提供制定教会预算的实用建议，支持事工成长、有效筹款并确保财务透明。",
+        "image": "/images/blog/church-budgeting.jpg",
+        "readTime": "8 分钟阅读",
+        "url": "/blog/church-budgeting"
+      }
+    ]
+  },
+  "page10": {
+    "title": "超过 50,000 间教会信任我们的平台来帮助运营",
+    "subtitle": "看看无数教会如何借助我们的平台增长慷慨和深化社区。"
+  }
+}
